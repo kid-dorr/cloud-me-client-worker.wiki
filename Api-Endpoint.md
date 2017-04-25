@@ -9,7 +9,7 @@ Welcome to the cloud-me-client-worker wiki!
 ## 1. Assign worker to cloud
 To assign your worker to cloud, you need a **secret key**, you can find it in your dashboard:
 + **Endpoint:** /w/api/v1/workers/connect
-+ **Data:**
++ **Params:**
     * secret: [your-secret-key]
     * id: [your-id-worker]
 + **Method:** POST
@@ -24,12 +24,12 @@ curl -d "secret=[your-secret-key]&id=[xxx-xxx-xxx|your-id-worker]" https://cloud
 ## 2. Get mailpass to check
 To your worker get a mailpass from cloud, you need a **secret key**, you can find it in your dashboard:
 * **Endpoint:** /w/api/v1/mails/next
-* **Data:**
+* **Params:**
     * secret: [your-secret-key]
 * **Method:** GET
 * **Example:**
 ````
-curl https://cloud-mailpass-empire.appspot.com//w/api/v1/mails/next?secret=[your-secret-key]
+curl https://cloud-mailpass-empire.appspot.com/w/api/v1/mails/next?secret=[your-secret-key]
 ````
 * **Response**
     * `{"status":0}` if no member has this secret
@@ -48,7 +48,7 @@ curl https://cloud-mailpass-empire.appspot.com//w/api/v1/mails/next?secret=[your
 ## 3. Update checked result
 To your worker get a mailpass from cloud, you need a **secret key**, you can find it in your dashboard:
 * **Endpoint:** /w/api/v1/results/new
-* **Data:**
+* **Params:**
     * secret: [your-secret-key]
     * mailId: Id of mail pass (string)
     * jobId: Id of job (string)
@@ -59,7 +59,7 @@ To your worker get a mailpass from cloud, you need a **secret key**, you can fin
 * **Method:** POST
 * **Example:**
 ````
-curl -d "secret=[your-secret-key]&mailId=[mail-id]&jobId=[id_job]&mailType=[type-mail]&type=[type]&result=[result]&data=[data]" https://cloud-mailpass-empire.appspot.com//w/api/v1/results/new
+curl -d "secret=[your-secret-key]&mailId=[mail-id]&jobId=[id_job]&mailType=[type-mail]&type=[type]&result=[result]&data=[data]" https://cloud-mailpass-empire.appspot.com/w/api/v1/results/new
 ````
 
 * **Response status:**
