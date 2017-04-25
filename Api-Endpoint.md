@@ -6,7 +6,8 @@ Welcome to the cloud-me-client-worker wiki!
 + Get mailpass to check
 + Update checked result
 
-When a member signed up to cloud, system create a secret key, you can find it in your dashboard follow the imange
+When a member signed up to cloud, system create a secret key, you can find it in your dashboard follow the image:![](https://raw.githubusercontent.com/kid-dorr/cloud-me-client-worker/master/key.png)
+
 
 
 ## 1. Assign worker to cloud
