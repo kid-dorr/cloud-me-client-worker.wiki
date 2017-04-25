@@ -6,6 +6,9 @@ Welcome to the cloud-me-client-worker wiki!
 + Get mailpass to check
 + Update checked result
 
+When a member signed up to cloud, system create a secret key, you can find it in your dashboard follow the imange
+
+
 ## 1. Assign worker to cloud
 To assign your worker to cloud, you need a **secret key**, you can find it in your dashboard:
 + **Endpoint:** /w/api/v1/workers/connect
